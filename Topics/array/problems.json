@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "array",
+    "name": "Array",
+    "tagId": "5"
+  },
+  "updatedAt": "2026-12-11T12:23:07.843Z",
+  "problems": [
+    {
+      "frontendId": "641",
+      "title": "Design Circular Deque",
+      "slug": "design-circular-deque",
+      "problemName": "0641-design-circular-deque",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-circular-deque/",
+      "folderPath": "0641-design-circular-deque/",
+      "readmePath": "0641-design-circular-deque/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0641-design-circular-deque.java",
+          "path": "0641-design-circular-deque/0641-design-circular-deque.java",
+          "sha": "6e7ac3b6138abb9a69abebbf5799285a133b6180",
+          "lastSyncedAt": "2026-12-11T12:23:07.843Z"
+        }
+      ]
+    }
+  ]
+}

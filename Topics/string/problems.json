@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T12:36:00.680Z",
+  "updatedAt": "2026-12-11T12:36:33.790Z",
   "problems": [
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "0014-longest-common-prefix/",
+      "readmePath": "0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0014-longest-common-prefix.c",
+          "path": "0014-longest-common-prefix/0014-longest-common-prefix.c",
+          "sha": "ff52e24ff2eb22daebeb8e4ae13c363d07fb88dd",
+          "lastSyncedAt": "2026-12-11T12:36:33.790Z"
+        }
+      ]
+    },
     {
       "frontendId": "17",
       "title": "Letter Combinations of a Phone Number",

@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-11T12:34:40.998Z",
+  "updatedAt": "2026-12-11T12:38:16.029Z",
   "problems": [
+    {
+      "frontendId": "4",
+      "title": "Median of Two Sorted Arrays",
+      "slug": "median-of-two-sorted-arrays",
+      "problemName": "0004-median-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+      "folderPath": "0004-median-of-two-sorted-arrays/",
+      "readmePath": "0004-median-of-two-sorted-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0004-median-of-two-sorted-arrays.c",
+          "path": "0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.c",
+          "sha": "328a2a19133e5a409e55fcef57bc318427c3d873",
+          "lastSyncedAt": "2026-12-11T12:38:16.029Z"
+        }
+      ]
+    },
     {
       "frontendId": "23",
       "title": "Merge k Sorted Lists",

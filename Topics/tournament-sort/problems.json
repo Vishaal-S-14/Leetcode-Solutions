@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "tournament-sort",
+    "name": "Tournament Sort",
+    "tagId": "122016"
+  },
+  "updatedAt": "2026-12-11T12:34:40.998Z",
+  "problems": [
+    {
+      "frontendId": "23",
+      "title": "Merge k Sorted Lists",
+      "slug": "merge-k-sorted-lists",
+      "problemName": "0023-merge-k-sorted-lists",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "folderPath": "0023-merge-k-sorted-lists/",
+      "readmePath": "0023-merge-k-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0023-merge-k-sorted-lists.c",
+          "path": "0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.c",
+          "sha": "893f58845cf871c8a6b15a4259ac91afe7308100",
+          "lastSyncedAt": "2026-12-11T12:34:40.998Z"
+        }
+      ]
+    }
+  ]
+}

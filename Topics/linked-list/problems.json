@@ -5,8 +5,28 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-11T12:28:46.594Z",
+  "updatedAt": "2026-12-11T12:34:22.469Z",
   "problems": [
+    {
+      "frontendId": "25",
+      "title": "Reverse Nodes in k-Group",
+      "slug": "reverse-nodes-in-k-group",
+      "problemName": "0025-reverse-nodes-in-k-group",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "folderPath": "0025-reverse-nodes-in-k-group/",
+      "readmePath": "0025-reverse-nodes-in-k-group/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0025-reverse-nodes-in-k-group.c",
+          "path": "0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.c",
+          "sha": "089ef795be4848414b0c46abf895bd888cce54e9",
+          "lastSyncedAt": "2026-12-11T12:34:22.469Z"
+        }
+      ]
+    },
     {
       "frontendId": "92",
       "title": "Reverse Linked List II",

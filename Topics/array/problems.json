@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T12:30:02.739Z",
+  "updatedAt": "2026-12-11T12:30:10.810Z",
   "problems": [
     {
       "frontendId": "34",
@@ -204,6 +204,26 @@
           "path": "0739-daily-temperatures/0739-daily-temperatures.java",
           "sha": "a458d60d5fe6c72a05360940904d03d431a54c20",
           "lastSyncedAt": "2026-12-11T12:28:31.109Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1920",
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "problemName": "1920-build-array-from-permutation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/build-array-from-permutation/",
+      "folderPath": "1920-build-array-from-permutation/",
+      "readmePath": "1920-build-array-from-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1920-build-array-from-permutation.java",
+          "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.java",
+          "sha": "94b9c91c5d40de8c899f43ee94c04d991e5a0a1d",
+          "lastSyncedAt": "2026-12-11T12:30:10.810Z"
         }
       ]
     }

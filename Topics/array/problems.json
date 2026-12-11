@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T12:44:27.095Z",
+  "updatedAt": "2026-12-11T12:44:31.993Z",
   "problems": [
     {
       "frontendId": "1",
@@ -363,7 +363,7 @@
           "filename": "0350-intersection-of-two-arrays-ii.java",
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java",
           "sha": "daa8a70c5dcceccbd76d0a3e572a21b169f68e5c",
-          "lastSyncedAt": "2026-12-11T12:30:54.157Z"
+          "lastSyncedAt": "2026-12-11T12:44:31.993Z"
         }
       ]
     },

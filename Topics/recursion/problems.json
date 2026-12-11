@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-11T12:34:22.469Z",
+  "updatedAt": "2026-12-11T12:34:33.013Z",
   "problems": [
+    {
+      "frontendId": "24",
+      "title": "Swap Nodes in Pairs",
+      "slug": "swap-nodes-in-pairs",
+      "problemName": "0024-swap-nodes-in-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+      "folderPath": "0024-swap-nodes-in-pairs/",
+      "readmePath": "0024-swap-nodes-in-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0024-swap-nodes-in-pairs.c",
+          "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.c",
+          "sha": "888d6898e6359cdc64ccf5095da501c66641856c",
+          "lastSyncedAt": "2026-12-11T12:34:33.013Z"
+        }
+      ]
+    },
     {
       "frontendId": "25",
       "title": "Reverse Nodes in k-Group",

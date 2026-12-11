@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T12:29:01.107Z",
+  "updatedAt": "2026-12-11T12:30:54.157Z",
   "problems": [
+    {
+      "frontendId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "problemName": "0350-intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+      "folderPath": "0350-intersection-of-two-arrays-ii/",
+      "readmePath": "0350-intersection-of-two-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0350-intersection-of-two-arrays-ii.java",
+          "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java",
+          "sha": "daa8a70c5dcceccbd76d0a3e572a21b169f68e5c",
+          "lastSyncedAt": "2026-12-11T12:30:54.157Z"
+        }
+      ]
+    },
     {
       "frontendId": "387",
       "title": "First Unique Character in a String",

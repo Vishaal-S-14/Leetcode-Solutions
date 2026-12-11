@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T12:33:29.258Z",
+  "updatedAt": "2026-12-11T12:39:14.467Z",
   "problems": [
     {
       "frontendId": "29",
@@ -24,6 +24,26 @@
           "path": "0029-divide-two-integers/0029-divide-two-integers.c",
           "sha": "e2aa3c23bf339e8cfeba12d5f45068eabefc255a",
           "lastSyncedAt": "2026-12-11T12:33:29.258Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1680",
+      "title": "Concatenation of Consecutive Binary Numbers",
+      "slug": "concatenation-of-consecutive-binary-numbers",
+      "problemName": "1680-concatenation-of-consecutive-binary-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-consecutive-binary-numbers/",
+      "folderPath": "1680-concatenation-of-consecutive-binary-numbers/",
+      "readmePath": "1680-concatenation-of-consecutive-binary-numbers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1680-concatenation-of-consecutive-binary-numbers.cpp",
+          "path": "1680-concatenation-of-consecutive-binary-numbers/1680-concatenation-of-consecutive-binary-numbers.cpp",
+          "sha": "7065cf36af66e3192b94f7e153fe25b82e133949",
+          "lastSyncedAt": "2026-12-11T12:39:14.467Z"
         }
       ]
     }

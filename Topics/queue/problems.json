@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-11T12:23:44.041Z",
+  "updatedAt": "2026-12-11T12:23:53.646Z",
   "problems": [
     {
       "frontendId": "232",
@@ -24,6 +24,26 @@
           "path": "0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
           "sha": "70f6f9de802ba6d3ce013e73c5391986a1a6d2b9",
           "lastSyncedAt": "2026-12-11T12:23:44.041Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "622",
+      "title": "Design Circular Queue",
+      "slug": "design-circular-queue",
+      "problemName": "0622-design-circular-queue",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-circular-queue/",
+      "folderPath": "0622-design-circular-queue/",
+      "readmePath": "0622-design-circular-queue/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0622-design-circular-queue.java",
+          "path": "0622-design-circular-queue/0622-design-circular-queue.java",
+          "sha": "d8af68073fb01c04a6fe9d2a23feeaf3a284d562",
+          "lastSyncedAt": "2026-12-11T12:23:53.646Z"
         }
       ]
     },

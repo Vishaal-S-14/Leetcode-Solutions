@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T12:38:30.394Z",
+  "updatedAt": "2026-12-11T12:43:13.159Z",
   "problems": [
     {
       "frontendId": "1",
@@ -163,7 +163,7 @@
           "filename": "0387-first-unique-character-in-a-string.java",
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
           "sha": "cfdfb3cf22b748fc3e40777d03b032df561f5c22",
-          "lastSyncedAt": "2026-12-11T12:29:01.107Z"
+          "lastSyncedAt": "2026-12-11T12:43:13.159Z"
         }
       ]
     },

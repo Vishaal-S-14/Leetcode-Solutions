@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T12:32:48.654Z",
+  "updatedAt": "2026-12-11T12:33:29.258Z",
   "problems": [
+    {
+      "frontendId": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "problemName": "0029-divide-two-integers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-two-integers/",
+      "folderPath": "0029-divide-two-integers/",
+      "readmePath": "0029-divide-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0029-divide-two-integers.c",
+          "path": "0029-divide-two-integers/0029-divide-two-integers.c",
+          "sha": "e2aa3c23bf339e8cfeba12d5f45068eabefc255a",
+          "lastSyncedAt": "2026-12-11T12:33:29.258Z"
+        }
+      ]
+    },
     {
       "frontendId": "66",
       "title": "Plus One",

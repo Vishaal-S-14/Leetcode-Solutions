@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T12:33:39.128Z",
+  "updatedAt": "2026-12-11T12:34:06.038Z",
   "problems": [
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "0027-remove-element/",
+      "readmePath": "0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0027-remove-element.c",
+          "path": "0027-remove-element/0027-remove-element.c",
+          "sha": "646ffd9570f5e6e19eed6de9cab6fb7bfae126e4",
+          "lastSyncedAt": "2026-12-11T12:34:06.038Z"
+        }
+      ]
+    },
     {
       "frontendId": "28",
       "title": "Find the Index of the First Occurrence in a String",

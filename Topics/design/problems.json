@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-11T12:42:28.694Z",
+  "updatedAt": "2026-12-11T12:42:45.305Z",
   "problems": [
     {
       "frontendId": "155",
@@ -23,7 +23,7 @@
           "filename": "0155-min-stack.java",
           "path": "0155-min-stack/0155-min-stack.java",
           "sha": "7045b79296975e620f8d3d4c173cb03b7a358819",
-          "lastSyncedAt": "2026-12-11T12:28:37.747Z"
+          "lastSyncedAt": "2026-12-11T12:42:45.305Z"
         }
       ]
     },

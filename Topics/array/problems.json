@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T12:42:58.595Z",
+  "updatedAt": "2026-12-11T12:43:07.671Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0034-find-first-and-last-position-of-element-in-sorted-array.java",
           "path": "0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java",
           "sha": "692b4652d7327a362e88b71e776db8ac6dfb6a7f",
-          "lastSyncedAt": "2026-12-11T12:28:56.719Z"
+          "lastSyncedAt": "2026-12-11T12:43:07.671Z"
         }
       ]
     },

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "z-algorithm",
+    "name": "Z Algorithm",
+    "tagId": "86036"
+  },
+  "updatedAt": "2026-12-11T12:33:39.128Z",
+  "problems": [
+    {
+      "frontendId": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "problemName": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+      "folderPath": "0028-find-the-index-of-the-first-occurrence-in-a-string/",
+      "readmePath": "0028-find-the-index-of-the-first-occurrence-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.c",
+          "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.c",
+          "sha": "2418e7ee51c0f8d9c1dd3e8d3bb6276b406f2c37",
+          "lastSyncedAt": "2026-12-11T12:33:39.128Z"
+        }
+      ]
+    }
+  ]
+}

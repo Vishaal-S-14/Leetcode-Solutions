@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T12:29:49.366Z",
+  "updatedAt": "2026-12-11T12:30:02.739Z",
   "problems": [
     {
       "frontendId": "34",
@@ -164,6 +164,26 @@
           "path": "0641-design-circular-deque/0641-design-circular-deque.java",
           "sha": "6e7ac3b6138abb9a69abebbf5799285a133b6180",
           "lastSyncedAt": "2026-12-11T12:28:00.273Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "0704-binary-search/0704-binary-search.java",
+          "sha": "848d9586d19f975ba9d1d7d7263948d378b48db4",
+          "lastSyncedAt": "2026-12-11T12:30:02.739Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T12:32:16.099Z",
+  "updatedAt": "2026-12-11T12:32:37.968Z",
   "problems": [
     {
       "frontendId": "66",
@@ -24,6 +24,26 @@
           "path": "0066-plus-one/0066-plus-one.java",
           "sha": "28736d53dcfad90660a6a4538bd8d7a6e0c6110a",
           "lastSyncedAt": "2026-12-11T12:29:27.216Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0412-fizz-buzz.java",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.java",
+          "sha": "909f13b486377d7beed17e4c5aebad7d1f96a2bd",
+          "lastSyncedAt": "2026-12-11T12:32:37.968Z"
         }
       ]
     },

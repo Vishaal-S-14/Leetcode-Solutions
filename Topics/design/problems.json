@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-11T12:28:37.747Z",
+  "updatedAt": "2026-12-11T12:42:00.567Z",
   "problems": [
     {
       "frontendId": "155",
@@ -83,7 +83,7 @@
           "filename": "0641-design-circular-deque.java",
           "path": "0641-design-circular-deque/0641-design-circular-deque.java",
           "sha": "6e7ac3b6138abb9a69abebbf5799285a133b6180",
-          "lastSyncedAt": "2026-12-11T12:28:00.273Z"
+          "lastSyncedAt": "2026-12-11T12:42:00.567Z"
         }
       ]
     }

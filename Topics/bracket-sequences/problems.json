@@ -5,8 +5,28 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-11T12:35:03.520Z",
+  "updatedAt": "2026-12-11T12:35:27.998Z",
   "problems": [
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "0020-valid-parentheses/",
+      "readmePath": "0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0020-valid-parentheses.c",
+          "path": "0020-valid-parentheses/0020-valid-parentheses.c",
+          "sha": "c4efad11c8079237f03dd4521704da05bb641c9c",
+          "lastSyncedAt": "2026-12-11T12:35:27.998Z"
+        }
+      ]
+    },
     {
       "frontendId": "22",
       "title": "Generate Parentheses",

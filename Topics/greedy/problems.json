@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-11T12:38:53.887Z",
+  "updatedAt": "2026-12-11T12:39:05.514Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "1536-minimum-swaps-to-arrange-a-binary-grid/1536-minimum-swaps-to-arrange-a-binary-grid.cpp",
           "sha": "44a3bb54213ea03917514167374bceb141ce621c",
           "lastSyncedAt": "2026-12-11T12:38:53.887Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1689",
+      "title": "Partitioning Into Minimum Number Of Deci-Binary Numbers",
+      "slug": "partitioning-into-minimum-number-of-deci-binary-numbers",
+      "problemName": "1689-partitioning-into-minimum-number-of-deci-binary-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partitioning-into-minimum-number-of-deci-binary-numbers/",
+      "folderPath": "1689-partitioning-into-minimum-number-of-deci-binary-numbers/",
+      "readmePath": "1689-partitioning-into-minimum-number-of-deci-binary-numbers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1689-partitioning-into-minimum-number-of-deci-binary-numbers.cpp",
+          "path": "1689-partitioning-into-minimum-number-of-deci-binary-numbers/1689-partitioning-into-minimum-number-of-deci-binary-numbers.cpp",
+          "sha": "31d0d0878cd76b8679227de76e1a0aa8536173ba",
+          "lastSyncedAt": "2026-12-11T12:39:05.514Z"
         }
       ]
     }

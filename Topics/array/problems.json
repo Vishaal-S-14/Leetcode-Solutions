@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T12:31:10.178Z",
+  "updatedAt": "2026-12-11T12:31:18.981Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "0739-daily-temperatures/0739-daily-temperatures.java",
           "sha": "a458d60d5fe6c72a05360940904d03d431a54c20",
           "lastSyncedAt": "2026-12-11T12:28:31.109Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "0977-squares-of-a-sorted-array/",
+      "readmePath": "0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0977-squares-of-a-sorted-array.java",
+          "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
+          "sha": "a715e59d10b45dab0ae3a670cf5a8a422e1fcf9d",
+          "lastSyncedAt": "2026-12-11T12:31:18.981Z"
         }
       ]
     },

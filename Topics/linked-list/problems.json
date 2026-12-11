@@ -5,8 +5,28 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-11T12:34:40.998Z",
+  "updatedAt": "2026-12-11T12:35:20.569Z",
   "problems": [
+    {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "problemName": "0021-merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "folderPath": "0021-merge-two-sorted-lists/",
+      "readmePath": "0021-merge-two-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0021-merge-two-sorted-lists.c",
+          "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.c",
+          "sha": "41f87e80fa21a2621694f486f53c9c43d1efcbe2",
+          "lastSyncedAt": "2026-12-11T12:35:20.569Z"
+        }
+      ]
+    },
     {
       "frontendId": "23",
       "title": "Merge k Sorted Lists",

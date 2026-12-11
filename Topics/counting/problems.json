@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-11T12:29:01.107Z",
+  "updatedAt": "2026-12-11T12:32:16.099Z",
   "problems": [
     {
       "frontendId": "387",
@@ -24,6 +24,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
           "sha": "cfdfb3cf22b748fc3e40777d03b032df561f5c22",
           "lastSyncedAt": "2026-12-11T12:29:01.107Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "1512-number-of-good-pairs/",
+      "readmePath": "1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1512-number-of-good-pairs.java",
+          "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
+          "sha": "b4d7ee172d32478df23889f8a4f66664fecda280",
+          "lastSyncedAt": "2026-12-11T12:32:16.099Z"
         }
       ]
     }

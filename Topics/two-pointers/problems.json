@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T12:30:35.616Z",
+  "updatedAt": "2026-12-11T12:30:54.157Z",
   "problems": [
     {
       "frontendId": "88",
@@ -104,6 +104,26 @@
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.java",
           "sha": "2220d1d1103a4e37d5b97cdbcfa8c5d105c4645a",
           "lastSyncedAt": "2026-12-11T12:30:26.160Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "problemName": "0350-intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+      "folderPath": "0350-intersection-of-two-arrays-ii/",
+      "readmePath": "0350-intersection-of-two-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0350-intersection-of-two-arrays-ii.java",
+          "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java",
+          "sha": "daa8a70c5dcceccbd76d0a3e572a21b169f68e5c",
+          "lastSyncedAt": "2026-12-11T12:30:54.157Z"
         }
       ]
     }
